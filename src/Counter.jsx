@@ -22,7 +22,7 @@ function Counter() {
 
             <h2>Counter Application</h2>
 
-            <h3 style={{ color: "yellow" }}>{count}</h3>
+            <h3 style={{ color: "green" }}>{count}</h3>
 
             <p>Current Count</p>
 
